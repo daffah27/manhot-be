@@ -17,7 +17,6 @@ const common_1 = require("@nestjs/common");
 const prisma_service_1 = require("../prisma/prisma.service");
 const create_room_dto_1 = require("./dto/create-room.dto");
 let RoomsService = class RoomsService {
-    prisma;
     constructor(prisma) {
         this.prisma = prisma;
     }

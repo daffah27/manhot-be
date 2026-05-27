@@ -12,9 +12,6 @@ Object.defineProperty(exports, "__esModule", { value: true });
 exports.CreateGuestDto = void 0;
 const class_validator_1 = require("class-validator");
 class CreateGuestDto {
-    fullName;
-    identityNumber;
-    phone;
 }
 exports.CreateGuestDto = CreateGuestDto;
 __decorate([

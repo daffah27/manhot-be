@@ -19,7 +19,6 @@ const create_booking_dto_1 = require("./dto/create-booking.dto");
 const common_2 = require("@nestjs/common");
 const jwt_auth_guard_1 = require("../auth/jwt-auth.guard");
 let BookingsController = class BookingsController {
-    bookingsService;
     constructor(bookingsService) {
         this.bookingsService = bookingsService;
     }

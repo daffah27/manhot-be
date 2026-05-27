@@ -13,17 +13,12 @@ exports.BookingsService = void 0;
 const common_1 = require("@nestjs/common");
 const prisma_service_1 = require("../prisma/prisma.service");
 let BookingsService = class BookingsService {
-    prisma;
     constructor(prisma) {
         this.prisma = prisma;
     }
     async create(createBookingDto) {
         const booking = await this.prisma.booking.create({
-            data: {
-                ...createBookingDto,
-                checkIn: new Date(createBookingDto.checkIn),
-                checkOut: new Date(createBookingDto.checkOut),
-            },
+            data: Object.assign(Object.assign({}, createBookingDto), { checkIn: new Date(createBookingDto.checkIn), checkOut: new Date(createBookingDto.checkOut) }),
         });
         await this.prisma.room.update({
             where: { id: createBookingDto.roomId },
@@ -39,7 +34,7 @@ let BookingsService = class BookingsService {
     async remove(id) {
         const booking = await this.prisma.booking.findUnique({ where: { id } });
         await this.prisma.room.update({
-            where: { id: booking?.roomId },
+            where: { id: booking === null || booking === void 0 ? void 0 : booking.roomId },
             data: { status: 'AVAILABLE' },
         });
         return this.prisma.booking.delete({ where: { id } });

@@ -11,7 +11,7 @@ export declare class GuestsService {
         identityNumber: string;
         phone: string;
     }, never, import("@prisma/client/runtime/client").DefaultArgs, {
-        omit: import("../../generated/prisma/internal/prismaNamespace").GlobalOmitConfig | undefined;
+        omit: import("../../generated/prisma/internal/prismaNamespace").GlobalOmitConfig;
     }>;
     findAll(): import("../../generated/prisma/internal/prismaNamespace").PrismaPromise<{
         id: string;
@@ -26,8 +26,8 @@ export declare class GuestsService {
         fullName: string;
         identityNumber: string;
         phone: string;
-    } | null, null, import("@prisma/client/runtime/client").DefaultArgs, {
-        omit: import("../../generated/prisma/internal/prismaNamespace").GlobalOmitConfig | undefined;
+    }, null, import("@prisma/client/runtime/client").DefaultArgs, {
+        omit: import("../../generated/prisma/internal/prismaNamespace").GlobalOmitConfig;
     }>;
     update(id: string, updateGuestDto: UpdateGuestDto): import("../../generated/prisma/models").Prisma__GuestClient<{
         id: string;
@@ -36,7 +36,7 @@ export declare class GuestsService {
         identityNumber: string;
         phone: string;
     }, never, import("@prisma/client/runtime/client").DefaultArgs, {
-        omit: import("../../generated/prisma/internal/prismaNamespace").GlobalOmitConfig | undefined;
+        omit: import("../../generated/prisma/internal/prismaNamespace").GlobalOmitConfig;
     }>;
     remove(id: string): import("../../generated/prisma/models").Prisma__GuestClient<{
         id: string;
@@ -45,6 +45,6 @@ export declare class GuestsService {
         identityNumber: string;
         phone: string;
     }, never, import("@prisma/client/runtime/client").DefaultArgs, {
-        omit: import("../../generated/prisma/internal/prismaNamespace").GlobalOmitConfig | undefined;
+        omit: import("../../generated/prisma/internal/prismaNamespace").GlobalOmitConfig;
     }>;
 }

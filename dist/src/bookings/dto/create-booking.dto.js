@@ -12,11 +12,6 @@ Object.defineProperty(exports, "__esModule", { value: true });
 exports.CreateBookingDto = void 0;
 const class_validator_1 = require("class-validator");
 class CreateBookingDto {
-    roomId;
-    guestId;
-    checkIn;
-    checkOut;
-    totalPrice;
 }
 exports.CreateBookingDto = CreateBookingDto;
 __decorate([

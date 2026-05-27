@@ -5,56 +5,56 @@ export declare class RoomsService {
     private prisma;
     constructor(prisma: PrismaService);
     create(createRoomDto: CreateRoomDto): import("../../generated/prisma/models").Prisma__RoomClient<{
-        roomNumber: string;
         type: string;
+        id: string;
+        roomNumber: string;
         pricePerNight: number;
         status: string;
-        id: string;
         createdAt: Date;
         updatedAt: Date;
     }, never, import("@prisma/client/runtime/client").DefaultArgs, {
-        omit: import("../../generated/prisma/internal/prismaNamespace").GlobalOmitConfig | undefined;
+        omit: import("../../generated/prisma/internal/prismaNamespace").GlobalOmitConfig;
     }>;
     findAll(): import("../../generated/prisma/internal/prismaNamespace").PrismaPromise<{
-        roomNumber: string;
         type: string;
+        id: string;
+        roomNumber: string;
         pricePerNight: number;
         status: string;
-        id: string;
         createdAt: Date;
         updatedAt: Date;
     }[]>;
     findOne(id: string): import("../../generated/prisma/models").Prisma__RoomClient<{
-        roomNumber: string;
         type: string;
+        id: string;
+        roomNumber: string;
         pricePerNight: number;
         status: string;
-        id: string;
         createdAt: Date;
         updatedAt: Date;
-    } | null, null, import("@prisma/client/runtime/client").DefaultArgs, {
-        omit: import("../../generated/prisma/internal/prismaNamespace").GlobalOmitConfig | undefined;
+    }, null, import("@prisma/client/runtime/client").DefaultArgs, {
+        omit: import("../../generated/prisma/internal/prismaNamespace").GlobalOmitConfig;
     }>;
     update(id: string, updateRoomDto: UpdateRoomDto): import("../../generated/prisma/models").Prisma__RoomClient<{
-        roomNumber: string;
         type: string;
+        id: string;
+        roomNumber: string;
         pricePerNight: number;
         status: string;
-        id: string;
         createdAt: Date;
         updatedAt: Date;
     }, never, import("@prisma/client/runtime/client").DefaultArgs, {
-        omit: import("../../generated/prisma/internal/prismaNamespace").GlobalOmitConfig | undefined;
+        omit: import("../../generated/prisma/internal/prismaNamespace").GlobalOmitConfig;
     }>;
     remove(id: string): import("../../generated/prisma/models").Prisma__RoomClient<{
-        roomNumber: string;
         type: string;
+        id: string;
+        roomNumber: string;
         pricePerNight: number;
         status: string;
-        id: string;
         createdAt: Date;
         updatedAt: Date;
     }, never, import("@prisma/client/runtime/client").DefaultArgs, {
-        omit: import("../../generated/prisma/internal/prismaNamespace").GlobalOmitConfig | undefined;
+        omit: import("../../generated/prisma/internal/prismaNamespace").GlobalOmitConfig;
     }>;
 }

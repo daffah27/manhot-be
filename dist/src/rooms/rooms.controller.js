@@ -20,7 +20,6 @@ const update_room_dto_1 = require("./dto/update-room.dto");
 const common_2 = require("@nestjs/common");
 const jwt_auth_guard_1 = require("../auth/jwt-auth.guard");
 let RoomsController = class RoomsController {
-    roomsService;
     constructor(roomsService) {
         this.roomsService = roomsService;
     }
