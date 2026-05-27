@@ -4,8 +4,8 @@ export declare class BookingsController {
     private readonly bookingsService;
     constructor(bookingsService: BookingsService);
     create(createBookingDto: CreateBookingDto): Promise<{
-        id: string;
         status: string;
+        id: string;
         createdAt: Date;
         updatedAt: Date;
         roomId: string;
@@ -16,11 +16,11 @@ export declare class BookingsController {
     }>;
     findAll(): import("../../generated/prisma/internal/prismaNamespace").PrismaPromise<({
         room: {
-            id: string;
             roomNumber: string;
             type: string;
             pricePerNight: number;
             status: string;
+            id: string;
             createdAt: Date;
             updatedAt: Date;
         };
@@ -32,8 +32,8 @@ export declare class BookingsController {
             phone: string;
         };
     } & {
-        id: string;
         status: string;
+        id: string;
         createdAt: Date;
         updatedAt: Date;
         roomId: string;
@@ -43,8 +43,8 @@ export declare class BookingsController {
         totalPrice: number;
     })[]>;
     remove(id: string): Promise<{
-        id: string;
         status: string;
+        id: string;
         createdAt: Date;
         updatedAt: Date;
         roomId: string;
