@@ -1,0 +1,50 @@
+generator client {
+  provider = "prisma-client"
+  output   = "../generated/prisma"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+model Room {
+  id            String    @id @default(uuid())
+  roomNumber    String    @unique
+  type          String
+  pricePerNight Float
+  status        String    @default("AVAILABLE")
+  createdAt     DateTime  @default(now())
+  updatedAt     DateTime  @updatedAt
+  bookings      Booking[]
+}
+
+model Guest {
+  id             String    @id @default(uuid())
+  fullName       String
+  identityNumber String    @unique
+  phone          String
+  createdAt      DateTime  @default(now())
+  bookings       Booking[]
+}
+
+model User {
+  id        String   @id @default(uuid())
+  username  String   @unique
+  password  String
+  role      String
+  createdAt DateTime @default(now())
+}
+
+model Booking {
+  id         String   @id @default(uuid())
+  roomId     String
+  guestId    String
+  checkIn    DateTime
+  checkOut   DateTime
+  totalPrice Float
+  status     String   @default("PENDING")
+  createdAt  DateTime @default(now())
+  updatedAt  DateTime @updatedAt
+  guest      Guest    @relation(fields: [guestId], references: [id])
+  room       Room     @relation(fields: [roomId], references: [id])
+}
