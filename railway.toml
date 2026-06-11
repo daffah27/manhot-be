@@ -1,0 +1,7 @@
+[build]
+
+[build.variables]
+NPM_CONFIG_PRODUCTION = "false"
+
+[deploy]
+startCommand = "node dist/main"
